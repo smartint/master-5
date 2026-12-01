@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Sexta sesión</title>
+<title>Quinta sesión</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@600;700;800;900&family=Open+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
@@ -446,7 +446,7 @@ footer{margin-top:40px;text-align:center;font-size:.8rem;color:var(--muted)}
   <aside class="sidebar">
     <div class="brand">
       <div class="brand-logo">🤖</div>
-      <h1>Sexta sesión<small>Tarea final, vídeo y robótica</small></h1>
+      <h1>Quinta sesión<small>Tarea final, vídeo y robótica</small></h1>
     </div>
     <nav class="nav" id="nav"></nav>
     <div class="side-box pals"><p>🎨 Paleta de colores</p><div class="palettes" id="palettes"></div></div>
@@ -455,7 +455,7 @@ footer{margin-top:40px;text-align:center;font-size:.8rem;color:var(--muted)}
 
   <main class="main">
     <div class="topbar">
-      <div class="crumb">Sexta sesión · <b id="crumb-title">Inicio</b></div>
+      <div class="crumb">Quinta sesión · <b id="crumb-title">Inicio</b></div>
       <div class="pager"><button id="prev-btn" aria-label="Sección anterior">← Anterior</button><button id="next-btn" aria-label="Sección siguiente">Siguiente →</button></div>
     </div>
 
@@ -463,7 +463,7 @@ footer{margin-top:40px;text-align:center;font-size:.8rem;color:var(--muted)}
     <section class="section" id="inicio">
       <div class="hero">
         <div>
-          <h2>Sexta sesión</h2>
+          <h2>Quinta sesión</h2>
           <p>La última sesión del curso: la tarea final (una WebQuest y su píldora en vídeo), herramientas para gestionar proyectos y trabajar con vídeo, y un recorrido por el pensamiento computacional, de Code.org y Scratch a Arduino, los robots y los drones.</p>
           <div class="chips"><span class="chip">📝 Tarea final</span><span class="chip">🎬 Vídeo</span><span class="chip">🧩 Programación</span><span class="chip">🤖 Robótica</span><span class="chip">🚁 Drones</span></div>
         </div>
@@ -655,7 +655,7 @@ footer{margin-top:40px;text-align:center;font-size:.8rem;color:var(--muted)}
 
     <!-- QUIZ -->
     <section class="section" id="quiz">
-      <div class="sec-head"><div class="badge c1">🎯</div><div><h2>Pon a prueba lo aprendido</h2><p>10 preguntas sobre la sexta sesión.</p></div></div>
+      <div class="sec-head"><div class="badge c1">🎯</div><div><h2>Pon a prueba lo aprendido</h2><p>10 preguntas sobre la Quinta sesión.</p></div></div>
       <div class="card quiz-wrap" id="quiz-box"></div>
     </section>
 
@@ -731,7 +731,7 @@ footer{margin-top:40px;text-align:center;font-size:.8rem;color:var(--muted)}
 
   /* ================= PALETA ================= */
   const Palette = {
-    KEY:'sexta_sesion_paleta',
+    KEY:'Quinta_sesion_paleta',
     list:[ ['lavanda','Lavanda',['#e9e3fb','#dcf4ea','#7b62c9']], ['menta','Menta',['#d5f1e4','#e0eefb','#2a8463']], ['melocoton','Melocotón',['#ffe3d3','#fbe1ec','#bb5a32']],
            ['oceano','Océano',['#d9eafb','#d6f2ef','#2d6aa8']], ['rosa','Rosa',['#fbdde9','#e9e3fb','#b0436f']], ['noche','Noche',['#252436','#3a3460','#b9a6f2']] ],
     init(){
@@ -840,7 +840,7 @@ footer{margin-top:40px;text-align:center;font-size:.8rem;color:var(--muted)}
 
   /* ================= PLANIFICADOR WEBQUEST ================= */
   const WQ = {
-    KEY:'sexta_sesion_webquest_v1',
+    KEY:'Quinta_sesion_webquest_v1',
     parts:[
       ['intro','🚪','Introducción','Presenta el tema y engancha al alumnado con una situación o pregunta de partida.'],
       ['tareas','🎯','Tareas','Describe el producto final que deben elaborar.'],
@@ -1094,7 +1094,7 @@ footer{margin-top:40px;text-align:center;font-size:.8rem;color:var(--muted)}
     },
     result(){
       const t = this.questions.length, pct = Math.round(this.s.score/t*100);
-      this.box.innerHTML = `<div class="quiz-result"><div class="quiz-dots" style="justify-content:center;margin-bottom:12px">${this.dots()}</div><div class="result-score">${this.s.score}/${t}</div><div class="muted" style="font-weight:700">${pct}%</div><div class="result-msg">${pct>=70?'🎉 ¡Muy bien! Dominas la sexta sesión.':'📚 Repasa las secciones e inténtalo de nuevo.'}</div><button class="btn" id="quiz-retry">🔄 Repetir quiz</button></div>`;
+      this.box.innerHTML = `<div class="quiz-result"><div class="quiz-dots" style="justify-content:center;margin-bottom:12px">${this.dots()}</div><div class="result-score">${this.s.score}/${t}</div><div class="muted" style="font-weight:700">${pct}%</div><div class="result-msg">${pct>=70?'🎉 ¡Muy bien! Dominas la Quinta sesión.':'📚 Repasa las secciones e inténtalo de nuevo.'}</div><button class="btn" id="quiz-retry">🔄 Repetir quiz</button></div>`;
       $('quiz-retry').addEventListener('click', () => this.reset());
     }
   };
